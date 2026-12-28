@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jordirodriguez.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/ca/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/ca/proyecto/notify/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/proyecto/notify/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/proyecto/notify/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/proyecto/notify/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/proyecto/notify/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/ca/proyecto/props/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/proyecto/props/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/proyecto/props/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/proyecto/props/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/proyecto/props/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/ca/proyecto/site/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/proyecto/site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/proyecto/site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/proyecto/site/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/proyecto/site/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/ca/trabajo/equipo/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/equipo/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/ca/trabajo/fcb/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/fcb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/fcb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/fcb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/fcb/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/ca/trabajo/fiverr/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/fiverr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/fiverr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/fiverr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/fiverr/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/ca/trabajo/formula/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/formula/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/formula/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/formula/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/formula/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/ca/trabajo/reparacion/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/reparacion/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/en/proyecto/notify/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/proyecto/notify/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/proyecto/notify/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/proyecto/notify/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/proyecto/notify/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/en/proyecto/props/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/proyecto/props/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/proyecto/props/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/proyecto/props/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/proyecto/props/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/en/proyecto/site/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/proyecto/site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/proyecto/site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/proyecto/site/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/proyecto/site/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/en/trabajo/equipo/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/equipo/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/en/trabajo/fcb/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/fcb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/fcb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/fcb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/fcb/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/en/trabajo/fiverr/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/fiverr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/fiverr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/fiverr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/fiverr/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/en/trabajo/formula/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/formula/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/formula/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/formula/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/formula/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/en/trabajo/reparacion/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/reparacion/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/proyecto/notify/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/proyecto/notify/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/proyecto/notify/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/proyecto/notify/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/proyecto/notify/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/proyecto/props/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/proyecto/props/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/proyecto/props/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/proyecto/props/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/proyecto/props/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/proyecto/site/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/proyecto/site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/proyecto/site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/proyecto/site/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/proyecto/site/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/trabajo/equipo/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/equipo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/equipo/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/trabajo/fcb/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/fcb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/fcb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/fcb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/fcb/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/trabajo/fiverr/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/fiverr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/fiverr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/fiverr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/fiverr/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/trabajo/formula/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/formula/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/formula/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/formula/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/formula/"/>
+  </url>
+  <url>
+    <loc>https://jordirodriguez.dev/trabajo/reparacion/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://jordirodriguez.dev/ca/trabajo/reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jordirodriguez.dev/en/trabajo/reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jordirodriguez.dev/trabajo/reparacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jordirodriguez.dev/trabajo/reparacion/"/>
+  </url>
+</urlset>
